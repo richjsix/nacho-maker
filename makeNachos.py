@@ -1,5 +1,6 @@
 import pyinputplus as pyin #imported the module as allis
 
+
 # TODO: Using 'inputMenu()' for chip type.
 chipType = pyin.inputMenu(['Yellow','White','Blue'],caseSensitive= False,prompt='Pick a chip: ' '\n')
 print(chipType)
@@ -9,8 +10,10 @@ proteinType = pyin.inputMenu(['Ground Beef', 'Diced Steaks','Grilled Chicken','T
 print(proteinType)
 
 # TODO: Using 'inputYesNO()' to ask if they want cheese .
+cheeseWanted = pyin.inputYesNo(prompt='Would you like cheese: \n')
 
 # TODO: if yes using 'inputMenu()' to ask the for a certain cheese type.
+cheeseType = pyin.inputMenu()
 
 # TODO: Using 'inputYesNO()' to ask if they want it loaded or plain .
 
@@ -30,3 +33,13 @@ PROTEIN ={
     'Tofu': 5.99
 }
 
+CHEESE ={
+    'Con Queso': 1.99,
+    'Blanco Queso':2.50,
+    'Organic Queso': 3.10
+}
+
+
+#logic to add dictionary to pick from
+#checkchips = pyin.inputMenu(list(CHIPS.keys()),prompt='Choose the cheese: \n')
+#print(f'Price: ${CHIPS[checkchips]}')
