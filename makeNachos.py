@@ -1,10 +1,14 @@
 import pyinputplus as pyin #imported the module as allis
 
 # TODO: Using 'inputMenu()' for chip type.
+chipType = pyin.inputMenu(['Yellow','White','Blue'],caseSensitive= False,prompt='Pick a chip: ' '\n')
+print(chipType)
 
 # TODO: Using 'inputMenu()' for the protein type.
+proteinType = pyin.inputMenu(['Ground Beef', 'Diced Steaks','Grilled Chicken','Tofu'],numbered= True,prompt='Pick a protien')
+print(proteinType)
 
-# TODO: Using 'inputYesNO()' to ask if they want cheese . 
+# TODO: Using 'inputYesNO()' to ask if they want cheese .
 
 # TODO: if yes using 'inputMenu()' to ask the for a certain cheese type.
 
